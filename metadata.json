@@ -1,0 +1,6 @@
+{
+  "name": "Happy 20th Birthday Sara",
+  "description": "An interactive Thai 20th birthday greeting card for Sara featuring a candle-blowing cake, secret gift passcode box, heartfelt birthday letter from Nice, and customizable music, photo, and video memories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
